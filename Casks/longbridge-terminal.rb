@@ -1,14 +1,14 @@
 cask "longbridge-terminal" do
-  version "0.32.0"
+  version "0.33.0"
 
   on_arm do
-    url "https://github.com/longbridge/longbridge-terminal/releases/download/v0.32.0/longbridge-terminal-darwin-arm64.tar.gz"
-    sha256 "19800158220e2aa4ff055c9b9f3295546e3c0cc15e4d55b114ed7b5c9c0b58a6"
+    url "https://github.com/longbridge/longbridge-terminal/releases/download/v0.33.0/longbridge-terminal-darwin-arm64.tar.gz"
+    sha256 "b5a14c1c3c25cb743eebb15987732044e89ecfdf4a47aa7b0f93d555313b9c75"
   end
 
   on_intel do
-    url "https://github.com/longbridge/longbridge-terminal/releases/download/v0.32.0/longbridge-terminal-darwin-amd64.tar.gz"
-    sha256 "37259aac4a5d8f174731159f88ee2c6f76d552c94aabe9333a934b561e7bca00"
+    url "https://github.com/longbridge/longbridge-terminal/releases/download/v0.33.0/longbridge-terminal-darwin-amd64.tar.gz"
+    sha256 "2287ac0d56de02765845c6a07697c050d81002cab4dc0a66a0521b9151eb8f6c"
   end
 
   desc "Longbridge Terminal CLI for US and HK stock market data and trading"
